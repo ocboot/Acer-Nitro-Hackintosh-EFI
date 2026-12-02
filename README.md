@@ -1,73 +1,36 @@
-# Acer Nitro — OpenCore Hackintosh EFI
+<p align="center">
+  <img src="./cover.webp" alt="Acer Nitro Hackintosh EFI" width="720" />
+</p>
 
-[![OpenCore](https://img.shields.io/badge/OpenCore-1.0.8-blue.svg)](https://github.com/acidanthera/OpenCorePkg) [![Platform](https://img.shields.io/badge/Platform-Intel-lightgrey.svg)](https://ocboot.com) [![Models](https://img.shields.io/badge/Models-3-green.svg)](https://ocboot.com)
+<h1 align="center">Acer Nitro — OpenCore EFI</h1>
 
-<!-- Optional: place banner.webp in this _github/ folder and uncomment the line below -->
-<!-- ![Banner](./banner.webp) -->
+<p align="center">
+  <a href="https://github.com/acidanthera/OpenCorePkg"><img src="https://img.shields.io/badge/OpenCore-1.0.8-blue.svg" alt="OpenCore 1.0.8" /></a>
+  <img src="https://img.shields.io/badge/Platform-Intel-lightgrey.svg" alt="Intel" />
+  <a href="https://ocboot.com"><img src="https://img.shields.io/badge/Website-ocboot.com-green.svg" alt="ocboot.com" /></a>
+</p>
 
-Tested OpenCore **1.0.8** EFI configurations for **Acer Nitro** (Laptop, Intel).
-All configurations are maintained and updated at **[ocboot.com](https://ocboot.com)**.
+<p align="center">
+  OpenCore EFI configurations for <strong>Acer Nitro</strong> (Laptop, Intel).<br />
+  Full hardware specs, BIOS notes, and installation guides are available on <a href="https://ocboot.com">ocboot.com</a>.
+</p>
 
 ## Supported Models
 
-| Model | CPU | GPU | Verified macOS | Download |
-|---|---|---|---|---|
-| **Acer Nitro AN515-52** | - | - | macOS | [Download 7z](https://github.com/ocboot/Acer-Nitro-Hackintosh-EFI/releases/download/latest/Acer-Nitro-AN515-52-EFI.7z) · [Details](https://ocboot.com/acer-nitro-an515-52-efi/) |
-| **Acer Nitro AN515-55 AN517-52** | - | - | macOS | [Download 7z](https://github.com/ocboot/Acer-Nitro-Hackintosh-EFI/releases/download/latest/Acer-Nitro-AN515-55-AN517-52-EFI.7z) · [Details](https://ocboot.com/acer-nitro-an515-55-an517-52-efi/) |
-| **Acer Nitro AN517-51 AN515-54** | - | - | macOS | [Download 7z](https://github.com/ocboot/Acer-Nitro-Hackintosh-EFI/releases/download/latest/Acer-Nitro-AN517-51-AN515-54-EFI.7z) · [Details](https://ocboot.com/acer-nitro-an517-51-an515-54-efi/) |
+- **Acer Nitro AN515-52** — [EFI Download](https://github.com/ocboot/Acer-Nitro-Hackintosh-EFI/releases/download/latest/Acer-Nitro-AN515-52-EFI.7z) · [Details](https://ocboot.com/acer-nitro-an515-52-efi/)
+- **Acer Nitro AN515-55 AN517-52** — [EFI Download](https://github.com/ocboot/Acer-Nitro-Hackintosh-EFI/releases/download/latest/Acer-Nitro-AN515-55-AN517-52-EFI.7z) · [Details](https://ocboot.com/acer-nitro-an515-55-an517-52-efi/)
+- **Acer Nitro AN517-51 AN515-54** — [EFI Download](https://github.com/ocboot/Acer-Nitro-Hackintosh-EFI/releases/download/latest/Acer-Nitro-AN517-51-AN515-54-EFI.7z) · [Details](https://ocboot.com/acer-nitro-an517-51-an515-54-efi/)
 
-## Model Notes & BIOS Settings
+## Installation Guide
 
-### Acer Nitro AN515-52
+- Follow the official **[Dortania OpenCore Install Guide](https://dortania.github.io/OpenCore-Install-Guide/)** for USB creation, BIOS configuration, and macOS installation.
+- Remember to generate your own unique SMBIOS (`PlatformInfo -> Generic`) before booting (serial numbers are intentionally cleared).
 
-EFI is universally compatible with Predator PH315-52, PH317-53, Nitro 5 AN515-54, AN517-51, Nitro 7 AN715-51, and Aspire 7 A715-74G (8th/9th Gen models).
+## Disclaimer
 
-To disable Secure Boot, you must first set an Administrator/Supervisor Password under BIOS Security.
-
-Set SATA mode to AHCI.
-
-To unlock the Advanced menu in Acer BIOS, press ctrl+s inside Advanced. If it doesn't show up, exit BIOS, re-enter, and press it again.
-
-Supports i5-8300H & i7-8750H.
-
-Possibly compatible:
-
-Predator Helios 300 PH315-51
-
-### Acer Nitro AN515-55 AN517-52
-
-BIOS configuration is required; see the instructions in the EFI package for details.
-
-Working: iGPU, audio, Ethernet, Wi-Fi, Bluetooth, trackpad, battery status, CPU power management.
-
-144Hz display — do not enable HiDPI.
-
-External display output is impossible as it is wired directly to the dGPU.
-
-The default storage mode is RAID. Press ctrl+s in BIOS Main to reveal the hidden menu and change SATA mode to AHCI.
-
-Suitable for variants including RTX 2060 with 144Hz panel.
-
-INTEL VTD in BIOS must be enabled.
-
-Supported: i5-10300H, i7-10750H, i7-10870H variants (60Hz & 144Hz).
-
-Compatible with both AN517-52 and AN515-55.
-
-Unsupported: i5-10200H
-
-### Acer Nitro AN517-51 AN515-54
-
-Compatible models:
-
-AN515-54 AN517-51
+- Shared for **free** for personal learning and technical exchange only. Reselling is strictly prohibited.
+- Always back up important data before modifying your EFI or installing macOS.
 
 ---
 
-## Usage
-
-1. Download the `.7z` archive for your exact model from the **[Releases](https://github.com/ocboot/Acer-Nitro-Hackintosh-EFI/releases)** page.
-2. Generate your own unique SMBIOS (`PlatformInfo -> Generic`) using GenSMBIOS before booting (serial numbers are intentionally cleared).
-3. Refer to the model-specific notes above for BIOS configuration.
-
-Maintained by **[OCBoot](https://ocboot.com)**.
+<p align="center">Maintained by <a href="https://ocboot.com"><strong>OCBoot</strong></a></p>
