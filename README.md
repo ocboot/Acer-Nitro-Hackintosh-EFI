@@ -17,9 +17,9 @@
 
 ## Supported Models
 
-- **Acer Nitro AN515-52** — [EFI Download](https://github.com/ocboot/Acer-Nitro-Hackintosh-EFI/releases/download/latest/Acer-Nitro-AN515-52-EFI.7z) · [Details](https://ocboot.com/acer-nitro-an515-52-efi/)
-- **Acer Nitro AN515-55 AN517-52** — [EFI Download](https://github.com/ocboot/Acer-Nitro-Hackintosh-EFI/releases/download/latest/Acer-Nitro-AN515-55-AN517-52-EFI.7z) · [Details](https://ocboot.com/acer-nitro-an515-55-an517-52-efi/)
-- **Acer Nitro AN517-51 AN515-54** — [EFI Download](https://github.com/ocboot/Acer-Nitro-Hackintosh-EFI/releases/download/latest/Acer-Nitro-AN517-51-AN515-54-EFI.7z) · [Details](https://ocboot.com/acer-nitro-an517-51-an515-54-efi/)
+- **Acer Nitro AN515-52** — [EFI Download](https://github.com/ocboot/Acer-Nitro-Hackintosh-EFI/releases/download/latest/Acer-Nitro-AN515-52-EFI.7z) · [Details](https://ocboot.com/acer-nitro-an515-52-hackintosh-efi/)
+- **Acer Nitro AN515-55 AN517-52** — [EFI Download](https://github.com/ocboot/Acer-Nitro-Hackintosh-EFI/releases/download/latest/Acer-Nitro-AN515-55-AN517-52-EFI.7z) · [Details](https://ocboot.com/acer-nitro-an515-55-an517-52-hackintosh-efi/)
+- **Acer Nitro AN517-51 AN515-54** — [EFI Download](https://github.com/ocboot/Acer-Nitro-Hackintosh-EFI/releases/download/latest/Acer-Nitro-AN517-51-AN515-54-EFI.7z) · [Details](https://ocboot.com/acer-nitro-an517-51-an515-54-hackintosh-efi/)
 
 ## Installation Guide
 
